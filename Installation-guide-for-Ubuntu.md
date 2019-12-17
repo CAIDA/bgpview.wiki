@@ -9,6 +9,7 @@ git checkout v1.0.0
 ./configure
 make
 sudo make install
+cd ..
 
 git clone git@github.com:CAIDA/bgpview.git
 cd bgpview
