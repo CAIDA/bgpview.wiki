@@ -3,12 +3,10 @@
 curl -S https://pkg.caida.org/os/ubuntu/bootstrap.sh | bash
 sudo apt install bgpstream libtimeseries libwandio1-dev
 
-git clone git@github.com:CAIDA/libipmeta.git
-cd libipmeta
-git checkout v1.0.0
-git submodule init
-git submodule update
-./build_latest.sh
+wget https://github.com/CAIDA/libipmeta/releases/download/v1.0.0/libipmeta-1.0.0.tar.gz
+tar zxf libipmeta-1.0.0.tar.gz
+cd libipmeta-1.0.0/
+./configure
 sudo make install
 sudo ldconfig
 cd ..
