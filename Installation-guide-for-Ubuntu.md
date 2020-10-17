@@ -11,7 +11,8 @@ sudo make install
 sudo ldconfig
 cd ..
 
-git clone git@github.com:CAIDA/bgpview.git
+#git clone git@github.com:CAIDA/bgpview.git
+git clone https://github.com/CAIDA/bgpview.git
 cd bgpview
 ./autogen.sh
 ./configure
