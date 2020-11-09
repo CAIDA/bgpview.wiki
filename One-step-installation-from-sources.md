@@ -1,4 +1,4 @@
-Here is a script that should be able to install bgpview with this single script. It pulls dependencies and install the libraries under $BASEDIR defined at the top of the script. Tested on Comet node.
+Here is a script that should be able to install bgpview with this single script. It pulls dependencies and install the libraries under **`$BASEDIR`** defined at the top of the script. Tested on Comet node.
 
 ```bash
 set -e
