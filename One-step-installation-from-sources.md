@@ -72,6 +72,7 @@ make install
 cd $SRCDIR
 git clone https://github.com/CAIDA/bgpview.git
 cd bgpview
+git checkout df301641f2663dcea437d1854e461c8a71aa9c42
 ./autogen.sh
 CPPFLAGS="-I$HDRDIR" LDFLAGS="-L$LIBDIR" ./configure --prefix=$ENVDIR/
 make
