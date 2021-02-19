@@ -1,5 +1,7 @@
 Here is a script that should be able to install bgpview with this single script. It pulls dependencies and install the libraries under **`$BASEDIR`** defined at the top of the script. Tested on Comet node.
 
+**Note**: this script does not work with new v6 code introduced by Shane (thus the `git checkout df301641f2663dcea437d1854e461c8a71aa9c42` line toward the end).
+
 ```bash
 set -e
 
