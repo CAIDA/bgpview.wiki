@@ -30,7 +30,7 @@ make
 make install
 
 cd $SRCDIR
-wget https://www.caida.org/tools/utilities/dbats/downloads/dbats-0.1.tar.gz
+wget https://www.caida.org/catalog/software/dbats/downloads/dbats-0.1.tar.gz
 tar xvzf dbats-0.1.tar.gz
 cd dbats-0.1
 CPPFLAGS="-I$HDRDIR" LDFLAGS="-L$LIBDIR" ./configure --prefix=$ENVDIR/
